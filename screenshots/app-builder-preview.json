@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "STRIKE 27",
+      "hasCanvas": false,
+      "bodyTextLen": 363,
+      "bodyTextHash": "8827141573c9400248bd056b40abc4d1fd3634afa7e756b1d202d3eeca6a1a1c",
+      "bodyTextPrefix": "STRIKE 27 Season 27 · Round 1 Northbridge · 1st Fixture Squad Ma",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "STRIKE 27",
+      "hasCanvas": false,
+      "bodyTextLen": 53,
+      "bodyTextHash": "e033174300abab22e1679f71d1fdabee8ef42999435f19e7156d6a94256781cc",
+      "bodyTextPrefix": "STRIKE 27 Night League is loading the harbour lights.",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

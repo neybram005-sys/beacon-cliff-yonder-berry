@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "STRIKE 27",
+      "hasCanvas": false,
+      "bodyTextLen": 365,
+      "bodyTextHash": "d77e6218477b52205764954730f29b9e80e8b03350ad31bd65792a05f52deee7",
+      "bodyTextPrefix": "STRIKE 27 Season 27 · Round 1 Northbridge · 1st Fixture Squad Ma",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "STRIKE 27",
+      "hasCanvas": false,
+      "bodyTextLen": 364,
+      "bodyTextHash": "2c6fac50208f3589a2b9ed83b95736c3ba223054db41cc1d486849da9c68d6b7",
+      "bodyTextPrefix": "STRIKE 27 Season 27 · Round 1 Northbridge · 1st New career Harbo",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "mobile: body text changed (53 -> 364 chars, hash mismatch)"
+  ]
+}

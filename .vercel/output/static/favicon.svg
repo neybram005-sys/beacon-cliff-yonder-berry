@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="STRIKE 27">
+  <rect width="32" height="32" rx="7" fill="#07090c"/>
+  <path d="M5.5 23.5C9.2 12.2 16.4 8.4 26.5 13.2" fill="none" stroke="#d6ff3f" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="23.2" cy="11.4" r="5.1" fill="#f4f1ea"/>
+  <path d="M19.4 10.1c1.6-1.5 4.2-1.8 6.4.2" fill="none" stroke="#128f78" stroke-width="1.3" stroke-linecap="round"/>
+  <circle cx="8.2" cy="24.2" r="1.7" fill="#ff5a36"/>
+</svg>

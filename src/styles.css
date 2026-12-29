@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #07090c;
+  --color-surface: #12171e;
+  --color-surface-2: #1b222c;
+  --color-fg: #f4f1ea;
+  --color-muted: #9aa3ad;
+  --color-primary: #d6ff3f;
+  --color-primary-ink: #14180a;
+  --color-teal: #128f78;
+  --color-ember: #ff5a36;
+  --color-line: #2a3340;
+  --color-danger: #ff5a36;
+  --font-sans: "Barlow", system-ui, sans-serif;
+  --font-display: "Oswald", "Arial Narrow", sans-serif;
+  --radius-lg: 1rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    height: 100%;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+  }
+
+  #app-shell {
+    min-height: 100dvh;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: 0.04em;
+  }
+
+  .kb-hint {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .touch-pad {
+    display: none;
+  }
+}
+
+@media (pointer: coarse) {
+  .kb-only {
+    display: none !important;
+  }
+
+  .touch-pad {
+    display: flex;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-ok {
+    animation: none !important;
+    transition: none !important;
+  }
+}
